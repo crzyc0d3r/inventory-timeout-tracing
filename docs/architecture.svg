@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 755" width="960" height="755" role="img" aria-labelledby="title desc" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Two lookup deadlines produce opposite stock answers for the same headphones.</title>
+  <desc id="desc">With 50 ms per attempt, both requests time out and a faulty fallback reports stock. With a 2,000 ms deadline, the same lookup finishes after about 300 ms and returns out of stock. The answer and trace reach the CLI or HTTP service. OTLP export is optional.</desc>
+  <rect x="1" y="1" width="958" height="753" rx="24" fill="#101b2a" stroke="#304157" stroke-width="2"/>
+  <rect x="175" y="24" width="610" height="58" rx="29" fill="#dae8fa" stroke="none" stroke-width="1.6"/>
+  <text x="503" y="61" font-size="24" font-weight="700" text-anchor="middle" fill="#10213a">Are the wireless headphones in stock?</text>
+  <path d="M199.0 48v10" stroke="#13b6a4" stroke-width="3.7" fill="none"/>
+  <path d="M205.0 41v24" stroke="#13b6a4" stroke-width="3.7" fill="none"/>
+  <path d="M211.0 36v34" stroke="#13b6a4" stroke-width="3.7" fill="none"/>
+  <path d="M217.0 44v18" stroke="#13b6a4" stroke-width="3.7" fill="none"/>
+  <path d="M223.0 39v28" stroke="#13b6a4" stroke-width="3.7" fill="none"/>
+  <path d="M229.0 47v12" stroke="#13b6a4" stroke-width="3.7" fill="none"/>
+  <path d="M436 82 V100 Q436 112 422 112 H259 Q245 112 245 124 V132" stroke="#ffad79" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#ffad79" transform="translate(245 142)"/>
+  <path d="M524 82 V100 Q524 112 538 112 H701 Q715 112 715 124 V132" stroke="#57e0cb" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#57e0cb" transform="translate(715 142)"/>
+  <text x="245" y="176" font-size="29" font-weight="700" text-anchor="middle" fill="#ffad79">50 ms deadline</text>
+  <text x="715" y="176" font-size="29" font-weight="700" text-anchor="middle" fill="#57e0cb">2,000 ms deadline</text>
+  <text x="245" y="208" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Two attempts time out.</text>
+  <text x="715" y="208" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">One lookup completes.</text>
+  <text x="117" y="256" font-size="19" font-weight="600" text-anchor="middle" fill="#c0cfe2">First try</text>
+  <rect x="180" y="244" width="209" height="12" rx="6" fill="#33435a" stroke="none" stroke-width="1.6"/>
+  <rect x="180" y="244" width="35" height="12" rx="6" fill="#ffad79" stroke="none" stroke-width="1.6"/>
+  <path d="M215 237v26" stroke="#ffad79" stroke-width="2" fill="none"/>
+  <circle cx="420" cy="250" r="14" fill="#392a26" stroke="#ffad79" stroke-width="2"/>
+  <path d="M415 245l10 10m0 -10l-10 10" stroke="#ffad79" stroke-width="3" fill="none"/>
+  <text x="117" y="296" font-size="19" font-weight="600" text-anchor="middle" fill="#c0cfe2">Retry</text>
+  <rect x="180" y="284" width="209" height="12" rx="6" fill="#33435a" stroke="none" stroke-width="1.6"/>
+  <rect x="180" y="284" width="35" height="12" rx="6" fill="#ffad79" stroke="none" stroke-width="1.6"/>
+  <path d="M215 277v26" stroke="#ffad79" stroke-width="2" fill="none"/>
+  <circle cx="420" cy="290" r="14" fill="#392a26" stroke="#ffad79" stroke-width="2"/>
+  <path d="M415 285l10 10m0 -10l-10 10" stroke="#ffad79" stroke-width="3" fill="none"/>
+  <text x="215" y="330" font-size="18" font-weight="600" text-anchor="middle" fill="#ffad79">50 ms</text>
+  <rect x="575" y="262" width="210" height="15" rx="7" fill="#264958" stroke="none" stroke-width="1.6"/>
+  <rect x="575" y="262" width="210" height="15" rx="7" fill="#57e0cb" stroke="none" stroke-width="1.6"/>
+  <circle cx="814" cy="269" r="14" fill="#103633" stroke="#57e0cb" stroke-width="2"/>
+  <path d="M807 269l5 5 9 -10" stroke="#57e0cb" stroke-width="3" fill="none"/>
+  <text x="690" y="312" font-size="19" font-weight="600" text-anchor="middle" fill="#57e0cb">About 300 ms</text>
+  <rect x="52.5" y="354" width="385" height="82" rx="15" fill="#392a26" stroke="#ac6946" stroke-width="1.6"/>
+  <text x="245" y="387" font-size="24" font-weight="700" text-anchor="middle" fill="#f1f5fc">Faulty fallback</text>
+  <text x="245" y="415" font-size="19" font-weight="400" text-anchor="middle" fill="#c0cfe2">Treat unknown stock as available.</text>
+  <rect x="522.5" y="354" width="385" height="82" rx="15" fill="#103633" stroke="#317e75" stroke-width="1.6"/>
+  <text x="715" y="387" font-size="24" font-weight="700" text-anchor="middle" fill="#f1f5fc">Inventory result</text>
+  <text x="715" y="415" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Use the verified stock status.</text>
+  <path d="M245 436V471" stroke="#ffad79" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#ffad79" transform="translate(245 481)"/>
+  <path d="M715 436V471" stroke="#57e0cb" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#57e0cb" transform="translate(715 481)"/>
+  <text x="245" y="516" font-size="29" font-weight="700" text-anchor="middle" fill="#f1f5fc">“In stock”</text>
+  <text x="715" y="516" font-size="29" font-weight="700" text-anchor="middle" fill="#f1f5fc">“Out of stock”</text>
+  <text x="245" y="548" font-size="20" font-weight="600" text-anchor="middle" fill="#ffad79">Root span · ERROR</text>
+  <text x="715" y="548" font-size="20" font-weight="600" text-anchor="middle" fill="#57e0cb">Root span · OK</text>
+  <path d="M245 564 V578 Q245 592 260 592 H331 Q346 592 346 606 V610" stroke="#ffad79" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#ffad79" transform="translate(346 620)"/>
+  <path d="M715 564 V578 Q715 592 700 592 H629 Q614 592 614 606 V610" stroke="#57e0cb" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#57e0cb" transform="translate(614 620)"/>
+  <rect x="185" y="624" width="590" height="58" rx="29" fill="#dae8fa" stroke="none" stroke-width="1.6"/>
+  <text x="503" y="661" font-size="24" font-weight="700" text-anchor="middle" fill="#10213a">Answer and trace via CLI or HTTP</text>
+  <rect x="209" y="640" width="30" height="6" rx="3" fill="#277c83" stroke="none" stroke-width="1.6"/>
+  <rect x="209" y="650" width="30" height="6" rx="3" fill="#338f9c" stroke="none" stroke-width="1.6"/>
+  <rect x="209" y="660" width="30" height="6" rx="3" fill="#315e9c" stroke="none" stroke-width="1.6"/>
+  <text x="480" y="723" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Optional OTLP export sends spans to a local collector.</text>
+</svg>
