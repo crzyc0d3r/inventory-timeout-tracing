@@ -27,17 +27,7 @@ On macOS or Linux, activate with `source .venv/bin/activate`. The CLI prints a r
 
 The stock service is an asynchronous local fixture that sleeps for 300 ms and returns **out of stock**. Each attempt has a real cancellation deadline. Scheduling overhead can push durations beyond the configured deadline. All stock data is synthetic. The default reply uses a template so that model variability cannot obscure the configuration change.
 
-```mermaid
-flowchart LR
-    Q[Stock question] --> L[Lookup with deadline]
-    L -->|First timeout| L
-    L -->|Second timeout| F[Assume available]
-    F --> A[Compose reply]
-    L -->|Verified result| A
-    A --> R[Answer and trace]
-    R --> C[CLI or HTTP]
-    R -. Optional .-> T[Local OTLP collector]
-```
+![Two lookup deadlines produce opposite stock answers for the same headphones.](docs/architecture.svg)
 
 ## Compare traces in CloudWatch Omni
 
